@@ -8,7 +8,7 @@
 Emma is currently pursuing a Ph.D. in Environmental Science, specializing in plant genetics. Emma is dedicated to conducting thorough research on plant genetics, with a specific focus on native species. She aims to contribute valuable insights to the field of environmental science and conservation. Emma requires a variety of native plant species with specific genetic traits for her research and also, she has limited funding for her projects. She needs a nursery that provides quality plants at a reasonable cost and provide her with more information about the species, considering her budget constraints.
 ### Home gardener - Alex
 Alex is a tech professional with a passion for gardening. Alex enjoys the satisfaction of growing fresh produce at home. There is a particular interest in cultivating herbs, vegetables, and fruits for personal consumption. Living in a region with distinct seasons, Alex faces challenges related to seasonal changes and needs guidance on selecting plants that thrive in the local climate. He needs a nursery that provides him seasonal guidance, and sustainable practices in maintaining the garden.
-### Gift Giver Seeking Plant/Trees Suggestions
+### Gift Giver Seeking Plant/Trees Suggestions - John
 John is a creative individual who enjoys thoughtful and meaningful gifts. He wants to find a thoughtful and visually appealing plant or tree as a gift for his friend Sarah, who recently moved into a new home with a garden. He is specifically looking for plants suitable for both indoor and outdoor spaces with personalized packages and plant care instructions to ensure the chosen plant thrives in its new environment. Despite his creative flair, John lacks expertise in plants and seeks a reliable online nursery for expert recommendations.
 ##  Need statements
 A research student needs to find a way to conduct a thorough research on plant genetics with quality plants and get more information so that she can complete her thesis paper on the genetic diversity of native plant species.
@@ -21,7 +21,7 @@ A gift giver needs to find a way to gift a friend a thoughtful and visually appe
 * Enhance customer experience - Discover our Plant Care Guides
 * Community engagement - Join our Workshops
 * Talk to our experts
-* Get your Gift certificates``
+* Get your Gift certificates
 ## Content outline
 ### Universal content
 1. Header
@@ -32,9 +32,10 @@ A gift giver needs to find a way to gift a friend a thoughtful and visually appe
 * Operating hours.
 * Social links.
 * Privacy policy.
+* Terms and Conditions.
 ### Homepage
-1. Hero section with brief introduction to the nursery.
-2. Call-to-action buttons to encourage visitors to explore further.
+1. Hero section with brief introduction to the nursery
+2. Call-to-action buttons to encourage visitors to explore further
 3. Featured products
 4. Gift Certificates
 5. Testimonials
@@ -44,7 +45,8 @@ A gift giver needs to find a way to gift a friend a thoughtful and visually appe
 2. Our Team
 * Founders.
 * Team members.
-### Product Page
+3. Our Commitment
+### Products Page
 1. Subsections for different plant categories such as Indoor Plants, Outdoor Plants
 * Card/block with descriptions and specifications for each plant/tree with a clear image.
 * Pricing information.
