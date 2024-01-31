@@ -17,20 +17,20 @@ A home gardener needs to find a way to optimize gardening practices within a lim
 
 A gift giver needs to find a way to gift a friend a thoughtful and visually appealing plant with the care instructions so that the chosen plant thrives in its new environment.
 ## Call to actions 
-Increase sales and revenue - Get gardening tips
-
-Enhance customer experience - Talk to an expert
-
-Community engagement - Learn from experts
+* Increase sales and revenue - Transform Your Space
+* Enhance customer experience - Discover our Plant Care Guides
+* Community engagement - Join our Workshops
+* Talk to our experts
+* Get your Gift certificates``
 ## Content outline
 ### Universal content
 1. Header
 * Logo.
 * Navigation menu.
 2. Footer
-* Contact information.
-* Social links.
+* Address.
 * Operating hours.
+* Social links.
 * Privacy policy.
 ### Homepage
 1. Hero section with brief introduction to the nursery.
@@ -45,11 +45,11 @@ Community engagement - Learn from experts
 * Founders.
 * Team members.
 ### Product Page
-1. Subsections for different plant categories (e.g., Indoor Plants, Outdoor Plants).
-* Detailed descriptions and specifications for each plant/tree with a clear image.
+1. Subsections for different plant categories such as Indoor Plants, Outdoor Plants
+* Card/block with descriptions and specifications for each plant/tree with a clear image.
 * Pricing information.
 2. Subsections for special collections such as Seasonal Picks, Drought-Tolerant Plants.
-* Detailed descriptions and specifications for each plant/tree with a clear image.
+* Card/Block with descriptions and specifications for each plant/tree with a clear image.
 * Pricing information.
 3. Garden supplies
 ### Resources Page
