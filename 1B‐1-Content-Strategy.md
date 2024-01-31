@@ -58,9 +58,9 @@ A gift giver needs to find a way to gift a friend a thoughtful and visually appe
 2. FAQ
 ### Services Page(What we offer?)
 1. Gift Certificate
-* Steps to get the gift certificates
+* Steps to get the gift certificates.
 2. Visit us
-* Talk to an expert
+* Talk to an expert.
 3. Delivery of the plants to your home
 4. Refund Policy
 ### Contact Us Page
