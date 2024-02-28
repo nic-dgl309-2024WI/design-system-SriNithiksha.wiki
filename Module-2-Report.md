@@ -27,6 +27,5 @@ The font styles have been applied to the design system website.
 I have created the utility class for each variable and every class has a namespace.  
 I have commented the CSS ruleset to describe them.  
 BEM is used correctly and consistently in the code.  
-
-
-
+## Reflection
+The initial feedback given was related to color, typography, and code organization, which required attention to ensure a accessible design system. In this module I understood the importance of choosing the appropriate colors and the appropriate font typeface. The use of utility class improves the standard of the code and makes it easy to use the utility class instead of styling each content. I also realized the importance of committing each change. It 
