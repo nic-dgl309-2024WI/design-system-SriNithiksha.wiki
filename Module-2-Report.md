@@ -15,9 +15,18 @@ There is no class name for each typeface.
 The utility class for each font is not displayed.   
 The fonts are not applied to the design system website.
 ### Code
-There are utility classes for few variables and has to be moved from the design-sytem.css file to the styls.css file.
-Every class is not having a namespace.
-The CSS ruleset do not have comments to describe them.
-The BEM is used correctly in some places but used inconsistently.
+There are utility classes for few variables and has to be moved from the design-sytem.css file to the styls.css file.   
+Every class is not having a namespace.    
+The CSS ruleset do not have comments to describe them.   
+The BEM is used correctly in some places but used inconsistently.   
+## Revisions
+I have made changes to identify the active page and the hover state meets the accessibility requirement.   
+I have changed the color swatches that is appropriate for the client and the use of each color is identified and made it easy to understand which colors can be used for the text on top of which background.  
+I have created the class name for each typeface and the utility class for each font typeface is displayed.  
+The font styles have been applied to the design system website.  
+I have created the utility class for each variable and every class has a namespace.  
+I have commented the CSS ruleset to describe them.  
+BEM is used correctly and consistently in the code.  
+
 
 
