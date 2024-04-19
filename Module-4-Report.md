@@ -36,7 +36,16 @@
 3. Hide the horizontal scroll in the code snippet section when not needed.
 4. Adjust the line height for the paragraph text.
 ## Revisions
-1.Adjusted the Background overlay color in the hero section.
-
+1. Adjusted the Background overlay color in the hero section.
+2. Adjusted the section widths to make sure text columns are not too wide.
+3. Added Padding on services text.
+4. Increased the size of the Social icons for accessibility.
+5. Fixed the hamburger menu.
+6. Adjusted the spacing between the elements in the footer section.
+7. Adjusted the padding in the about us section.
+8. Made the accordion section as two columns.
+9. The horizontal scroll in the code snippet section is hidden when not needed.
+10. Adjusted the line height for the paragraph text.
 ## Reflection
+
 ## Bonus revisions
