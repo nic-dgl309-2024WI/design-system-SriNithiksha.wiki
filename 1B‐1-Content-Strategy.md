@@ -30,15 +30,19 @@ A gift giver needs to find a way to gift a friend a thoughtful and visually appe
 2. Footer
 * Address.
 * Operating hours.
+* live map.
 * Social links.
 * Privacy policy.
-* Terms and Conditions.
 ### Homepage
 1. Hero section with brief introduction to the nursery
 2. Call-to-action buttons to encourage visitors to explore further
-3. Featured products
-4. Gift Certificates
-5. Testimonials
+3. Seasonal Favorites.
+4. Plants Category.
+5. Services - (Gift certificate, Delivery service, Refund policy).
+6. FAQ.
+7. About us.
+8. Testimonials.
+9. Contact form.
 ### About Us Page
 1. Our Story
 * History and mission.
