@@ -22,7 +22,7 @@
 9. Hamburger menu
 10. Alignment on mobile
 ### Students feedback
-### Demo site Feedback
+#### Demo site Feedback
 1. The paragraph texts should be reduced to 60 characters length.
 2. Adjust the spacing between elements in the footer for mobile view.
 3. Increase the icon size of the social icons in the footer.
@@ -30,7 +30,7 @@
 5. Make the accordion a little broader or make it as two columns.
 6. Adjust padding in the about us section.
 7. Add padding to the footer.
-### Design-system site
+#### Design-system site
 1. Add spacing in the sidebar.
 2. Apply equal/even padding in all pages.
 3. Hide the horizontal scroll in the code snippet section when not needed.
