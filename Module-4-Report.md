@@ -1,1 +1,42 @@
 # Report and project revisions
+## Tasks
+* Build the demo site
+* Complete the design-system site by creating all pages in the side menu bar
+## Feedback
+### Instructor feedback
+* Git 
+1. Commits are well-formatted
+* Code 
+1. Some namespacing missing
+2. BEM is mostly pretty good but some inconsistencies (ie. l-justify-space-between should be l-flex--space-between because space between is a modifier of l-flex, carousel-container should be c-carousel__container since the container is an element of the carousel)
+3. I recommend that you do a thorough refactoring of your code to demonstrate that you understand namespacing and BEM
+* Interface 
+1. Announcement scroll should go in the opposite direction - watch accessibility of black text on blue. Move to top?
+2. Hero background is dark 
+3. Check spelling 
+4. Categories cannot be on carousel. Change the title of this section or find a different way to display categories 
+5. Adjust section widths to make sure text columns are not too wide 
+6. Padding on services text 
+7. Who we are section - vertical spacing and h2 styling 
+8. Social icons accessibility 
+9. Hamburger menu
+10. Alignment on mobile
+### Students feedback
+### Demo site Feedback
+1. The paragraph texts should be reduced to 60 characters length.
+2. Adjust the spacing between elements in the footer for mobile view.
+3. Increase the icon size of the social icons in the footer.
+4. Scroll text in the header is hard to read( black on top of blue was not visible).
+5. Make the accordion a little broader or make it as two columns.
+6. Adjust padding in the about us section.
+7. Add padding to the footer.
+### Design-system site
+1. Add spacing in the sidebar.
+2. Apply equal/even padding in all pages.
+3. Hide the horizontal scroll in the code snippet section when not needed.
+4. Adjust the line height for the paragraph text.
+## Revisions
+1.Adjusted the Background overlay color in the hero section.
+
+## Reflection
+## Bonus revisions
