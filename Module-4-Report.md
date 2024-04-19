@@ -47,5 +47,14 @@
 9. The horizontal scroll in the code snippet section is hidden when not needed.
 10. Adjusted the line height for the paragraph text.
 ## Reflection
-
+* The feedback highlighted various areas for improvement, including code organization, naming conventions, accessibility concerns, and interface layout.
+* I am still trying to improve my understanding of the names pacing and BEM.
+* I have taken in all the feedbacks given by my classmates and redid my work based on it.
+* I really wish I had more time as I would like to change the color swatches for my website as I don't feel satisfied with my choice of colors.
+* Overall I learnt more about code formatting, git commits consistencies, designing the mobile and based on it style the desktop and  y doing so i noticed that the use of CSS is minimal and also by creating the class names using name spacing helps in editing things the easy way. 
 ## Bonus revisions
+* Created a new  section for the contact us by adding a form.
+* Redid the sitemap of the demo site based on the current structure of my website.
+* Redid my content strategy wiki file based on the current improvements in the demo site.
+* Created a new container for the paragraph length which only holds up to 60 characters.
+* Created a new structure for the accordion section.
