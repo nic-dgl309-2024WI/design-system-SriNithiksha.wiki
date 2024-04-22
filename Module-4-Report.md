@@ -40,7 +40,6 @@
 2. Adjusted the section widths to make sure text columns are not too wide.
 3. Added Padding on services text.
 4. Increased the size of the Social icons for accessibility.
-5. Fixed the hamburger menu.
 6. Adjusted the spacing between the elements in the footer section.
 7. Adjusted the padding in the about us section.
 8. Made the accordion section as two columns.
@@ -50,11 +49,12 @@
 * The feedback highlighted various areas for improvement, including code organization, naming conventions, accessibility concerns, and interface layout.
 * I am still trying to improve my understanding of the names pacing and BEM.
 * I have taken in all the feedbacks given by my classmates and redid my work based on it.
-* I really wish I had more time as I would like to change the color swatches for my website as I don't feel satisfied with my choice of colors.
+* I really wish I had more time as I would like to change the color swatches for my website as I don't feel satisfied with my choice of colors and also make my hamburger menu to work.
 * Overall I learnt more about code formatting, git commits consistencies, designing the mobile and based on it style the desktop and  y doing so i noticed that the use of CSS is minimal and also by creating the class names using name spacing helps in editing things the easy way. 
 ## Bonus revisions
 * Created a new  section for the contact us by adding a form.
-* Conducted Testing for the demo site and attached he reports.
+* Created a new structure for the accordion section.
+* Conducted Testing for the demo site and attached the reports.
 * Redid my content strategy wiki file based on the current improvements in the demo site.
 * Created a new container for the paragraph length which only holds up to 60 characters.
-* Created a new structure for the accordion section.
+* Changed my primary color to a bit darker shade of the same color.
